@@ -326,6 +326,7 @@ model-viewer .ar-btn { position: absolute; right: clamp(14px, 2vw, 22px); bottom
 .closing { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 24px; border-top: 1px solid var(--rule); padding-top: clamp(28px, 4vw, 44px); }
 .closing h2 { margin-bottom: 10px; }
 .closing p { margin: 0; color: var(--steel); max-width: 38rem; }
+.closing .actions { margin-top: 0; }
 
 /* Docs */
 
